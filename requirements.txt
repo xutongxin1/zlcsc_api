@@ -1,4 +1,13 @@
+# v2 运行时依赖
 fastapi
-lxml
-Requests
+requests
 uvicorn
+
+# 测试
+pytest
+httpx
+
+# v1 遗留脚本（spider.py / eda_svg.py）使用；v2 服务不依赖
+lxml
+# playwright  # 旧 spider.py 中保留的浏览器方案，按需安装
+# cairosvg    # eda_svg.py 生成 sch_svg/pcb_svg 时需要
